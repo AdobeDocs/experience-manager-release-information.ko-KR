@@ -21,10 +21,10 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
-workflow-type: ht
-source-wordcount: '1325'
-ht-degree: 100%
+source-git-commit: 6818f065d98a8ff072cd44a72ed24da57745dc68
+workflow-type: tm+mt
+source-wordcount: '1342'
+ht-degree: 98%
 ---
 # [!DNL Experience Manager] 릴리스 로드맵 {#aem-releases-roadmap}
 
@@ -61,14 +61,14 @@ ht-degree: 100%
 | 유지 관리 릴리스 [29023](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | 자동 업데이트 | 2026년 10월 26~28일 | 업데이트됨 |
 | 기능 릴리스 [2026.10.0](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0#aem-foundation-beta-programs) | 기능 활성화 | 2026년 10월 29일 | 활성화됨 |
 | 유지 관리 릴리스 [29251](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | 자동 업데이트 | 2026년 11월 9~11일 | 업데이트됨 |
-| 기능 릴리스 [2026.11.0](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | 기능 활성화 | 2026년 11월 19일 | 활성화됨 |
+| 기능 릴리스 [2026.11.0](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | 기능 활성화 | 2026년 11월 19일 | 활성화됨 |
+| 유지 관리 릴리스 [29643](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | 자동 업데이트 | 2026년 12월 7~9일 | 업데이트됨 |
+| 기능 릴리스 [2026.12.0](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | 기능 활성화 | 2026년 12월 10일 | 활성화됨 |
 
 ### 예정된 [!DNL Cloud Service] 릴리스 {#upcoming}
 
 | 릴리스 | 이벤트 | 일정 | 상태 |
 |---|---|---|---|
-| 유지 관리 릴리스 [29643](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | 자동 업데이트 | 2026년 12월 7~9일 | 대상 |
-| 기능 릴리스 2026.12.0 | 기능 활성화 | 2026년 12월 10일 | 대상 |
 | 유지 관리 릴리스 | 자동 업데이트 | 2027년 1월 11~13일 | 대상 |
 | 유지 관리 릴리스 | 자동 업데이트 | 2027년 1월 25~27일 | 대상 |
 | 기능 릴리스 2027.1.0 | 기능 활성화 | 2027년 1월 28일 | 대상 |
@@ -105,7 +105,7 @@ ht-degree: 100%
 
 >[!NOTE]
 >
-> Adobe에서는 각 AEM 6.5 LTS 서비스 팩이 제공되는 대로 도입할 것을 권장합니다.최신 기능, 개선 사항 및 버그 수정의 이점을 누릴 수 있도록 분기별 업데이트를 계획하세요.
+> Adobe에서는 각 AEM 6.5 LTS 서비스 팩이 제공되는 대로 도입할 것을 권장합니다. 최신 기능, 개선 사항 및 버그 수정의 이점을 누릴 수 있도록 분기별 업데이트를 계획하세요.
 > 
 > 보안 수정 사항은 최신 서비스 팩에만 제공됩니다.
 
