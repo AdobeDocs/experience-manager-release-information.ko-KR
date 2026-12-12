@@ -61,7 +61,7 @@ ht-degree: 98%
 | 유지 관리 릴리스 [29023](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | 자동 업데이트 | 2026년 10월 26~28일 | 업데이트됨 |
 | 기능 릴리스 [2026.10.0](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0#aem-foundation-beta-programs) | 기능 활성화 | 2026년 10월 29일 | 활성화됨 |
 | 유지 관리 릴리스 [29251](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | 자동 업데이트 | 2026년 11월 9~11일 | 업데이트됨 |
-| 기능 릴리스 [2026.11.0](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | 기능 활성화 | 2026년 11월 19일 | 활성화됨 |
+| 기능 릴리스 [2026.11.0](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | 기능 활성화 | 2026년 11월 19일 | 활성화됨 |
 | 유지 관리 릴리스 [29643](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | 자동 업데이트 | 2026년 12월 7~9일 | 업데이트됨 |
 | 기능 릴리스 [2026.12.0](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | 기능 활성화 | 2026년 12월 10일 | 활성화됨 |
 
